@@ -8,7 +8,7 @@ Purpose
 -------
 
 The purpose of this document is to give a detailed description of the requirements for the “ERP & CRM” 
- Application as a whole. It will illustrate the purpose and complete declaration for the development of the system.
+application as a whole. It will illustrate the purpose and complete declaration for the development of the system.
 It will also explain system constraints, interface and interactions with other external applications.
 
 This document is primarily intended to be proposed to users for their needs and a reference
