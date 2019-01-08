@@ -9,7 +9,7 @@ It will also describe what type of stakeholders will use the system and what fun
 Product Perspective
 -------------------
 
-.. image:: /_static/block-diagram.jpg
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/block-diagram.jpg
 
 
 The system will consist of one main part : *the website application*.
