@@ -8,18 +8,18 @@ Purpose
 -------
 
 The purpose of this document is to give a detailed description of the requirements for the “ERP & CRM” 
-Website & Application. It will illustrate the purpose and complete declaration for the development of system.
+ Application as a whole. It will illustrate the purpose and complete declaration for the development of the system.
 It will also explain system constraints, interface and interactions with other external applications.
 
-This document is primarily intended to be proposed to a customer for its approval and a reference 
-for developing the first version of the system for the development team.
+This document is primarily intended to be proposed to users for their needs and a reference
+for developing the different versions of the system for people interested in getting involved in an Open Source project.
 
 We will provide UML & SysML diagrams to illustrate the product.
 
 Scope
 -----
 
-An ERP system, or *Enterprise Resource Planning*,  will be developed to match general enterprise requirements 
+An ERP system, or **Enterprise Resource Planning**,  will be developed to match general enterprise requirements
 in terms of resource management and most precisely in this case project managements  along with assigned 
 tasks with time consumed and agenda fields.
 The entire system will be linked to a CRM (Customer Relationship Management) which concentrate 
@@ -30,11 +30,10 @@ to fill an e-commerce website which main template will also be included in the c
 
 The accounting system will be opened to different accounting rules (Europe and US).
 
-The whole system should be able to provide API libraries in order to be linked by Android applications 
-and other tierce parts. The system will be designed based on micro services to ease the deployment of the architecture and provide the best support and enhancement possibilities.
+The whole system is divided in micro services applications, each one providing API access in order to be linked by Android applications
+and other tierce parts.
 
-Furthermore, a dedicated service will handle secure connection with double checking via email and SMS.
-The software will need an Internet connection at all time. Docker images will be configured to host the services.
+The software will need an Internet connection at all time. Docker images will be configured to deploy the services.
 
 Definitions, acronyms and abbreviations
 ---------------------------------------
