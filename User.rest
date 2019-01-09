@@ -51,24 +51,6 @@ We review here the different way to access the service from the outside...
 
 
 
-@deprecated
-
-
-To store the users and companies and provide access to them on the main portal we need to have a specific database,
-all other company related data and managemnt tables will be stored independantly in other databases.
-
-In other words, there is one database per company and one main database which is shared among all companies. This scheme allows the use of several companies on the same portal and save the hassle of installing the system several times.
-
-Additionnaly, a new database will be created for each fiscal year, once a fiscal year is ended,
-no more database interaction will occur, the database will be saved and stored in a secured environment.
-It will be accessible for achives purposes and also for faster web experience as a new database
-with empty tables is used at the beginning of a new fiscal year.
-
-
-
-
-
-
 User/Authentication interface
 -----------------------------
 
