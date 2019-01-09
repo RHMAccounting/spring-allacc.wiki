@@ -1,0 +1,48 @@
+=================
+Access Management
+=================
+
+This service is here to list all accessible services for a company and a user.
+It must take a parameter identifying the current user and in return the service will provide the listing of all the services.
+
+In case a user wishes to get access to an optional service or a paid one, the application will handle the linking with third parts such as credit card validation or any type of system.
+
+Again here, there is no IDE interface to interact directly with the functionalities, An API will be maintained.
+
+A database will be created for each user and each service independently. The name of the database will match a key registered here in this service.
+
+Use Cases
+---------
+
+Following the use cases describing the access management application :
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/access_management_use_case.jpg
+
+
+Sequences diagram
+-----------------
+
+...
+
+
+Class diagram
+-------------
+
+Let's see the classes involved within the access management micro service.
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/access_management_class_diagram.jpg
+
+A user Key is being used to control access to the details of the services on a per user basis. THe key is generated during the registration phase via the authenticating service.
+Besides the user key, the IP address and the url of the service with a specific API address will be used to control the access.
+
+Database
+--------
+
+This micro service will run on its own with a dedicated relational database such as PostGresql, Oracle or Mysql.
+
+
+
+API System
+----------
+
+We review here the different way to access the service from the outside...
