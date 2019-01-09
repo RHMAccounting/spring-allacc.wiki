@@ -4,30 +4,7 @@
 Requirements Specification for ERP / CRM website
 ================================================
 
-Contents:
-
-.. toctree::
-   :maxdepth: 4
-
-   updates
-   intro
-   system
-   functional
-
-   technical
-
-
-
-
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`modindex`
-* :ref:`search`
-
+* [[Introduction]]
 
 
 
