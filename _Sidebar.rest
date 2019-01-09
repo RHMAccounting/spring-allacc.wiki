@@ -10,6 +10,11 @@ Requirements Specification for ERP / CRM website
     + [[User Authentication and Registration|User]]
     + [[Access Management|Access]]
     + [[Company Identification|Company]]
+    + [[Enterprise Parameters|Enterprise]]
+    + [[Address Service|Address]]
+    + [[Chart of Accounts|Chart]]
+    + [[Accounting journal|Accounting]]
+    + [[Contact Management|Contact]]
 
 
 

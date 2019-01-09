@@ -1,0 +1,36 @@
+======================
+Enterprise parameters
+======================
+
+In addition to the configuration of a company, an entity might need to define parameters for the following elements :
+
+    * treated currencies
+    * taxes types and rates
+    * VAT rates
+    * ...
+
+This service aims at configuring those parameters.
+
+Use Cases
+---------
+
+Let's see what kind of use cases we identify in this micro service :
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/enterprise_parameters_use_cases.jpg
+
+
+Sequences diagram
+-----------------
+
+How the micro service interacts iself with various functionalities...
+
+
+Class diagram
+-------------
+
+Several entities are interacting for the whole service to work :
+
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/enterprise_parameters_class_diagram.jpg
+
+

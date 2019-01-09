@@ -1,0 +1,121 @@
+==================
+Accounting Journal
+==================
+
+This is the heart of the project as most of the services implemented will interact with the accounting journal.
+There is one main service which takes care of the different rules accross the countries, this module defines the content of a company's accounting journal.
+
+Besides modules adding entries to the journal, there are also a bunch of applications which read from it so let's view the content of the main module.
+
+The journal module/service
+--------------------------
+
+The journal is the place where all events are written up for a company and it must contain all necessary elements to retrieve all required details.
+We will first list the mandatory entries of a journal for the account manager, then we will cover the table(s) and fields involved to finish with the main functions to implement in our module.
+
+
+Mandatory entries
+^^^^^^^^^^^^^^^^^
+
+Following is a table showing the entries in the order for the journal in its XML or TXT format.
+
++---------------+------------------------------------+
+|Order          |Reference                           |
++===============+====================================+
+|1              |JournalCode                         |
++---------------+------------------------------------+
+|2              |JournalLib                          |
++---------------+------------------------------------+
+|3              |EcritureNum                         |
++---------------+------------------------------------+
+|4              |EcritureDate                        |
++---------------+------------------------------------+
+|5              |CompteNum                           |
++---------------+------------------------------------+
+|6              |CompteLib                           |
++---------------+------------------------------------+
+|7              |CompAuxNum                          |
++---------------+------------------------------------+
+|8              |CompAuxLib                          |
++---------------+------------------------------------+
+|9              |PieceRef                            |
++---------------+------------------------------------+
+|10             |PieceDate                           |
++---------------+------------------------------------+
+|11             |EcritureLib                         |
++---------------+------------------------------------+
+|12             |Debit                               |
++---------------+------------------------------------+
+|13             |Credit                              |
++---------------+------------------------------------+
+|14             |EcritureLet                         |
++---------------+------------------------------------+
+|15             |DateLet                             |
++---------------+------------------------------------+
+|16             |ValidDate                           |
++---------------+------------------------------------+
+|17             |Montantdevise                       |
++---------------+------------------------------------+
+|18             |Idevise                             |
++---------------+------------------------------------+
+
+
+.. Note::
+   Based on the country of the application, entry codes might be different - for this system requirements, we only display the French codes -
+
+
+
+
+Use cases diagram
+^^^^^^^^^^^^^^^^^
+
+Here is the diagram showing the actions involved within the service.
+
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/accounting_Journal_use_cases.jpg
+
+Secondary actors can interact with the service to retrieve and treat information directly with the journal (ie: ERP services...)
+
+Sequences diagrams
+^^^^^^^^^^^^^^^^^^
+
+
+
+Class Diagram
+^^^^^^^^^^^^^
+
+A few classes to deal with :
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/accounting_journal_class_diagram.jpg
+
+The chart account references will match the ones defined within the Chart of Accounts service. A user won't be able to enter something different.
+
+
+Database
+^^^^^^^^
+
+
+
+
+
+Journal codes & Export
+^^^^^^^^^^^^^^^^^^^^^^
+
+In france we have these codes :
+
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/ecritures-journal.jpg
+
+
+
+**FEC extension**
+
+
+The FEC extension defines a standard to display the above entry codes in the right order. For instance, the french government requires the following rules :
+
+  `Legifrance.gouv <https://www.legifrance.gouv.fr/affichCodeArticle.do?idArticle=LEGIARTI000027804775&cidTexte=LEGITEXT000006069583&dateTexte=20130802&oldAction=rechCodeArticle>`_
+
+The FEC file generation will be dedicated to another service covering different formats.
+
+
+
