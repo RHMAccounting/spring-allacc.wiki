@@ -1,0 +1,100 @@
+====================================
+User Authentication and Registration
+====================================
+
+A software as the one described here must implement a process of authentication for the user to access a secure
+interface and access services.
+
+The purpose of this section is to detail the service(s) involved in the authentication and
+registration process of the main user of a company.
+
+
+Use Case
+--------
+
+Following is a Use case describing the authentication system :
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/authentication_use_case.jpg
+
+Upon registration, a user will be able to add new users with different right accesses to a company. Basic details of the company are needed.
+
+Sequences diagram
+-----------------
+
+...
+
+
+Class diagram
+-------------
+
+Let's see the classes involved within the authenticating micro service.
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/authentication_class_diagram.jpg
+
+
+As you have noticed, a user can manage multiple companies with different roles.
+A logging system which purpose is to track logged in users at any time. This way we can clean up the base when we detect unused access for a certain period of time...
+
+
+Database
+--------
+
+This micro service will run on its own with a dedicated relational database such as PostGresql, Oracle or Mysql.
+There won't be any user interface for this service. It will provide an API system so it can interact with other services.
+
+
+
+API System
+----------
+
+We review here the different way to access the service from the outside...
+
+
+
+@deprecated
+
+
+To store the users and companies and provide access to them on the main portal we need to have a specific database,
+all other company related data and managemnt tables will be stored independantly in other databases.
+
+In other words, there is one database per company and one main database which is shared among all companies. This scheme allows the use of several companies on the same portal and save the hassle of installing the system several times.
+
+Additionnaly, a new database will be created for each fiscal year, once a fiscal year is ended,
+no more database interaction will occur, the database will be saved and stored in a secured environment.
+It will be accessible for achives purposes and also for faster web experience as a new database
+with empty tables is used at the beginning of a new fiscal year.
+
+
+
+
+
+
+User/Authentication interface
+-----------------------------
+
+
+
+
+A first-time user of the web portal should see the log-in page when he/she opens the application.
+If the user is not registered, he should ask the manager/administrator to do that.
+
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/login.jpg
+
+
+If the user is not a first time user and has left the browser for more than 20 minutes,
+then he should see the login page again. Login details are stored on the server side for 20 minutes
+if cookies are enabled on the user device.
+
+Login history is stored on the database and regularly the user will have to confirm
+the details via SMS or a phone call. This feature adds a level of security.
+Any strange attempts to access the secured portal will be notified and will lead to the double verification.
+
+First time administrator will have to fill up details about the company as follow :
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/company-profile.jpg
+
+
+Once a user is logged in and the company registered, he will be directed to the main page or Control Panel as follow :
+
+.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/control-panel.jpg

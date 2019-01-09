@@ -7,7 +7,6 @@ Requirements Specification for ERP / CRM website
 * [[Introduction]]
 * [[System Description|System]]
 * [[Functional Requirements|Functional]]
-  - [[Packages]]
-    + [[User Authentication and Registration|User]]
+  + [[User Authentication and Registration|User]]
 
 
