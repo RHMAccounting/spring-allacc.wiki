@@ -15,6 +15,10 @@ Requirements Specification for ERP / CRM website
     + [[Chart of Accounts|Chart]]
     + [[Accounting journal|Accounting]]
     + [[Contact Management|Contact]]
+    + [[CRM|Crm]]
+    + [[Inventory]]
+    + [[Services]]
+    + [[Point of Sales|Pos]]
 
 
 
