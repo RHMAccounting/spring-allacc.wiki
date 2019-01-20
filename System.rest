@@ -25,7 +25,7 @@ generation as well as an accounting journal.
 All services can run independantly from each others and can be deployed on multiple server instances (Cloud).
 
 
-## TO BE RE WRITTED :
+## TO BE REWRITEN :
 
 Besides the main part from which users can have access from any computer devices including smart-phones and pads,
 there will be libraries which allow mobile applications and other third part component to manage the most used
