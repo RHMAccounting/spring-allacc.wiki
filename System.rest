@@ -12,12 +12,20 @@ Product Perspective
 .. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/overall-system.png
 
 
-The system will consist of one main part : *the website application*.
-This application will be used to manage resources and tasks planning, quote, orders and invoice
-generation as well as the journal (accounting).
+The system will consist of multiple micro services which combined allow users to access various features from the following client applications :
 
-The website application will stand on the server side and will be accessed securely by
-the users of the enterprise, not customers. Customers have access to the e-commerce part of the system only.
+    1. a Website portal (the front end part built using React library)
+    2. an Android application
+    3. external services (via APIs)
+
+
+This application as a whole will be used to manage resources and tasks planning, quote, orders and invoice
+generation as well as an accounting journal.
+
+All services can run independantly from each others and can be deployed on multiple server instances (Cloud).
+
+
+## TO BE RE WRITTED :
 
 Besides the main part from which users can have access from any computer devices including smart-phones and pads,
 there will be libraries which allow mobile applications and other third part component to manage the most used
