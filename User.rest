@@ -21,7 +21,7 @@ Following is a Use case diagram describing the authentication system :
 
 .. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/authentication_use_case.jpg
 
-    ** TODO : PICTURE of OAuth2 flow and cloud system
+** TODO : PICTURE of OAuth2 flow and cloud system
 
 Upon registration, a user will be able to add new users with different right accesses to a company.
 Basic details of the company are needed.
