@@ -12,11 +12,12 @@ registration process of the main user of a company.
 Use Case
 --------
 
-Following is a Use case describing the authentication system :
+Following is a Use case diagram describing the authentication system :
 
 .. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/authentication_use_case.jpg
 
-Upon registration, a user will be able to add new users with different right accesses to a company. Basic details of the company are needed.
+Upon registration, a user will be able to add new users with different right accesses to a company.
+Basic details of the company are needed.
 
 Sequences diagram
 -----------------
@@ -55,23 +56,14 @@ User/Authentication interface
 -----------------------------
 
 
-
-
-A first-time user of the web portal should see the log-in page when he/she opens the application.
+A first-time user of the client interface (react application, Android application) should see the log-in page when he/she opens the application.
 If the user is not registered, he should ask the manager/administrator to do that.
-
 
 .. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/login.jpg
 
 
-If the user is not a first time user and has left the browser for more than 20 minutes,
-then he should see the login page again. Login details are stored on the server side for 20 minutes
-if cookies are enabled on the user device.
-
-Login history is stored on the database and regularly the user will have to confirm
-the details via SMS or a phone call. This feature adds a level of security.
-Any strange attempts to access the secured portal will be notified and will lead to the double verification.
-
+Login traces are kept inside the database.
+The Authentication service (OAuth2 tier service or in house via OpenSource or entirely built) will be configurable by the owner of the service.
 First time administrator will have to fill up details about the company as follow :
 
 .. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/company-profile.jpg
@@ -80,3 +72,11 @@ First time administrator will have to fill up details about the company as follo
 Once a user is logged in and the company registered, he will be directed to the main page or Control Panel as follow :
 
 .. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/control-panel.jpg
+
+OAuth2 Tier Service
+^^^^^^^^^^^^^^^^^^^
+
+To ease the development of the platform, several external services will be available depending on the administrator.
+
+*Okta* and *Keycloak* are selected by default. Okta is a cloud identity solution free of use for a certain amount of clients and Keycloak is an Open Source identity and access management resource.
+
