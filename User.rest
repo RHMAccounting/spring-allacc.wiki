@@ -19,7 +19,6 @@ Use Case
 
 Following is a Use case diagram describing the authentication system :
 
-.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/authentication_use_case.jpg
 
 ** TODO : PICTURE of OAuth2 flow and cloud system
 
@@ -29,7 +28,6 @@ Basic details of the company are needed.
 Sequences diagram
 -----------------
 
-...
 
 
 Class diagram
