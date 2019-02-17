@@ -86,7 +86,7 @@ But once it touches to some important data...
 
 Following is a diagram showing the context of the system :
 
-.. image:: https://github.com/RHMAccounting/spring-allacc/blob/master/DOC/static/images/context.jpg
+.. image:: https://github.com/RHMAccounting/DOC/raw/master/DOC/static/images/context.jpg
 
 
 Constraints
